@@ -1,0 +1,122 @@
+*{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins',sans-serif;
+    }
+    body{
+        background:#ffffff;
+        scroll-behavior:smooth;
+    }
+
+    .Judul1{
+        margin-right:810px;
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+    }
+
+    body{
+        background: #fff;
+    }
+
+    .Navbar{
+        font-size: 16px;
+    }
+
+    header{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:18px 60px;
+        position:fixed;top:0;
+        background:white;z-index:1000;
+        box-shadow:0 0 10px rgba(0,0,0,0.08);
+
+    }
+    header ul{
+        display:flex;
+        gap:10px;
+        list-style:none;
+    }
+
+    header a{
+        text-decoration:none;
+        color:#5b645b;
+        font-weight:500;
+    }
+
+    .hero{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:140px 70px 80px;
+    }
+
+    .hero-title1{
+        font-size:60px;
+        color:#5b645b;
+        font-weight:700;
+        line-height:1.15;
+    }
+
+    .hero-title2{
+        font-size:120px;
+        color:#d20c0c;
+        font-weight:700;
+        line-height:1.15;
+        margin-right: 100px;
+    }
+
+    .login-btn {
+        background: #d9001b;
+        color: white;
+        border: none;
+        padding: 8px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .hero img{
+        width:450px;
+    }
+
+    .info-wrapper{
+        margin-top:20px;
+        display:flex;
+        justify-content:center;
+        gap:20px;
+        padding-bottom:35px;
+    }
+
+    .info-card{
+        width:250px;
+        background:white;
+        border-radius:12px;
+        padding:25px;
+        box-shadow:0 0 10px rgba(0,0,0,0.08);
+
+    }
+
+    .info-card h3{
+        margin-top:10px;
+        font-size:19px;
+        color:#5b645b;
+    }
+
+    .btn{
+        background:#c00808;
+        color:white;
+        border:none;
+        padding:10px 22px;
+        margin-top:15px;
+        border-radius:50px;
+        cursor:pointer;
+    }
+
+    .btn:hover{
+        background:#5b645b;
+    }
+    
